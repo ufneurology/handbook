@@ -216,6 +216,13 @@ html`<div style="border:1px solid #d7dce3;border-radius:12px;padding:1.1rem 1.25
     </tr>
     <tr class="cat-sympatholytic">
       <td><span class="badge">Sympatholytic</span></td>
+      <td class="drug">Guanfacine</td>
+      <td>Central α2-agonist</td>
+      <td class="dose">0.5–2 mg PO every 12 h</td>
+      <td>Hypotension, sedation, dry mouth, dizziness</td>
+    </tr>
+    <tr class="cat-sympatholytic">
+      <td><span class="badge">Sympatholytic</span></td>
       <td class="drug">Dexmedetomidine</td>
       <td>α2-agonist</td>
       <td class="dose">0.2–0.7 μg/kg/h IV infusion; titrate to effect</td>
@@ -289,47 +296,46 @@ html`<div style="border:1px solid #d7dce3;border-radius:12px;padding:1.1rem 1.25
 Onset of severe brain injury:
 
 To establish diagnosis, exclude / treat mimics before attributing symptoms to PSH:
-- Infection, PE, neuroleptic malignant syndrome, seizures
+- Infection, PE, neuroleptic malignant syndrome, seizures, hydrocephalus, autonomic dysreflexia
 
 Longitudinal PSH Assessment Measure:
 First consult day (__/__):
 
 ## Plan
-Remove triggers such as Pain, Urinary retention, constipation, gastric paresis, spasticity, poor positioning, poorly fitting orthotics, pressure sores, ambient heat/cold and noise
+Remove triggers: pain, urinary retention, constipation, gastric paresis, spasticity, poor positioning, poorly fitting orthotics, pressure sores, ambient heat/cold and noise
 - Bite block if trismus
 
-Supportive management must occur in parallel with pharmacological therapies; Hydration, normotermia, electrolytes optimization, nutrition (NG or PEG early)
+Supportive management in parallel with pharmacologic therapy: hydration, normothermia, electrolyte optimization, nutrition (NG or PEG early)
 
-Pharmacological managment
+Pharmacologic management
+
 # Preventive medications
 Sympatholytics
-- Propranolol: PO 20-60mg q4-q6h; monitor for hypotension and bradycardia
-- Guanfacine: PO 0.5-2mg q12h; monitor for hypotension and sedation
-- Clonidine: PO 100-400mcg q8-12h with max of 1200mcg/day; monitor for hypotension and sedation
-- Fentanyl: Transdermal Patch 12–100 μg/h; monitor for sedation and constipation
-
+- Propranolol: 20–60 mg PO every 4–6 h; monitor for hypotension, bradycardia, bronchospasm
+- Labetalol: 100–200 mg PO every 12 h; monitor for bradycardia, hypotension
+- Metoprolol tartrate: 25 mg PO every 8 h; monitor for bradycardia, hypotension, fatigue
+- Clonidine: 100 μg PO every 8–12 h; titrate (max 1200 μg/day); monitor for dry mouth, sedation, hypotension
+- Guanfacine: 0.5–2 mg PO every 12 h; monitor for hypotension, sedation
+- Dexmedetomidine: 0.2–0.7 μg/kg/h IV infusion; titrate to effect; monitor for hypotension, bradycardia, sedation
 
 Pain control
-- Acetaminophen: 650–1000mg PO q6h; monitor for liver injury
-- Gabapentin: 600–1200mg TID PO; monitor for hypotension sedation
+- Morphine: 1–10 mg IV bolus (treatment); infusion titrate to effect (prevention); monitor for sedation, hypotension, respiratory depression, constipation
+- Gabapentin: 100 mg PO every 8 h; titrate (max 4800 mg/day); monitor for sedation, dizziness
 
-Spasticity/Posturing Management
-- Baclofen: 5-30mg q6-q12h; monitor for sedation, constipation and hypotension
-- Dantrolene: 25–100mg PO TID–QID; monitor for respiratory dpression and sedation
+Spasticity / Posturing
+- Baclofen: 5 mg PO every 8 h; titrate (max 80 mg/day); IT specialist use only; monitor for sedation, dizziness, hypotension, constipation
+- Dantrolene: 0.5–2 mg/kg IV every 6–12 h (max 10 mg/kg/day); monitor for hepatotoxicity, respiratory depression
 
-Fever
-- Acetaminophen 650–1000mg PO q6h; monitor for liver injury
-- Bromocriptine: 1.25-20mg PO q12h; monitor for diarrhea and hypotension
+Fever / Diaphoresis
+- Bromocriptine: 1.25 mg PO every 12 h; titrate (max 40 mg/day); monitor for nausea, GI upset, diarrhea, hypotension
 
 # Abortive medications
-Sympatholytics
-- Propofol: 10mg IV bolus; infusion ≤4 mg/kg/h, ventilated patients only; monitor for hypotension and sedation
-
 Pain control
-- Morphine IV 1-10mg; monitor for hypotension due to venodilation
+- Morphine: 1–10 mg IV bolus; monitor for hypotension due to venodilation
 
-Spasticity/Posturing Management
+Spasticity / Posturing
 AVOID RECURRENT USE OF BENZODIAZEPINES
-- Midazolam (Versed): IV 1-2mg; monitor for sedation and hypotension
-- Lorazepam (Ativan): IV 0.5–2mg; monitor for sedation and hypotension
+- Midazolam: 1–2 mg IV bolus; monitor for respiratory depression, hypotension
+- Lorazepam: 1–4 mg IV bolus; monitor for respiratory depression, hypotension
+- Diazepam: 1–10 mg IV bolus; monitor for respiratory depression, hypotension
 ```

@@ -1,0 +1,187 @@
+---
+title: "Hereditary Neuropathies"
+category: "Neuromuscular"
+---
+
+# What are hereditary neuropathies?
+
+Hereditary neuropathies are a common entity and should be considered in your differentials. Although there are many clinical phenotypes and an ever-increasing number of genetic causes, you should familiarize yourself with the most common presentations and variants for your practice.
+
+Charcot-Marie-Tooth (CMT), the most common of all hereditary causes, has a prevalence of 10--40 per 100,000, which is more than CIDP and ALS for example. Although variable by region, CMT1A (PMP22 duplications) represents \~50% of CMT cases, followed by 5--10% with CMT1B (MPZ mutations), CMTX1 (GJB1 mutation) and CMT2A (MFN2 mutations). Once again, this is variable between cohorts, with Asian populations having less PMP22 proportions for example.
+
+Although common, hereditary neuropathies are clinically and genetically variable, which adds diagnostic uncertainty. In being the most common subtype of the most common hereditary neuropathy, CMT1A will be used as a general framework for a classic hereditary neuropathy presentation. Other relevant clinical phenotypes will be discussed separately.
+
+Other hereditary neuropathies beyond CMT include hereditary neuropathy with liability to pressure palsies (HNPP), hereditary motor neuropathy (HMN) (also called distal SMA), hereditary sensory neuropathy (HSN), hereditary sensory and autonomic neuropathy (HSAN) and familial amyloid neuropathy.
+
+# CMT
+
+## Separating subtypes of CMT
+
+In general, all types of CMT are length-dependent, sensorimotor, and slowly progressive. There are though many a growing variety of hereditary neuropathies that now fall into the CMT umbrella term and thus a large array of phenotypes is recognized.
+
+The most widespread way to subcategorize CMT is based on the type of neuronal damage (demyelinating vs. axonal) and inheritance pattern:
+
+```{=html}
+<style>
+.cmt-wrap { overflow-x: auto; margin: 1rem 0 1.5rem; }
+.cmt-table {
+  width: 100%;
+  border-collapse: separate;
+  border-spacing: 0;
+  font-size: 0.92rem;
+  line-height: 1.35;
+}
+.cmt-table th {
+  background: #1f2937;
+  color: #f9fafb;
+  text-align: left;
+  font-weight: 600;
+  padding: 0.55rem 0.7rem;
+}
+.cmt-table td {
+  padding: 0.5rem 0.7rem;
+  vertical-align: top;
+  border-bottom: 1px solid #e5e7eb;
+}
+.cmt-table tr:last-child td { border-bottom: none; }
+.cmt-table .type { font-weight: 650; }
+</style>
+
+<div class="cmt-wrap">
+<table class="cmt-table">
+  <caption style="caption-side:top; text-align:left; font-weight:650; padding-bottom:0.4rem;">
+    Major CMT subtypes by electrophysiology and inheritance
+  </caption>
+  <thead>
+    <tr>
+      <th>Subtype</th>
+      <th>Electrophysiology</th>
+      <th>Inheritance</th>
+      <th>Notes</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td class="type">CMT1</td>
+      <td>Demyelinating</td>
+      <td>Autosomal dominant</td>
+      <td>Most common overall (CMT1A = PMP22 duplication ~50%)</td>
+    </tr>
+    <tr>
+      <td class="type">CMT-1X</td>
+      <td>Demyelinating / intermediate</td>
+      <td>X-linked</td>
+      <td>Usually GJB1; males more severe</td>
+    </tr>
+    <tr>
+      <td class="type">CMT2</td>
+      <td>Axonal</td>
+      <td>Autosomal dominant</td>
+      <td>CMT2A = MFN2 common</td>
+    </tr>
+    <tr>
+      <td class="type">CMT3</td>
+      <td>—</td>
+      <td>—</td>
+      <td>Falling out of favor; former Dejerine–Sottas now early-onset CMT1/2/4</td>
+    </tr>
+    <tr>
+      <td class="type">CMT4</td>
+      <td>Demyelinating</td>
+      <td>Autosomal recessive</td>
+      <td>Often earlier and more severe</td>
+    </tr>
+  </tbody>
+</table>
+</div>
+```
+It was common place to designate CMT subtypes by appending a letter to the major CMT category, for example CMT1A being a demyelinating form due to PMP22 gene mutation. However, given that the field is literally running out of letters to put in front of CMT subtypes, there is more of a trend to name the subtype based on the gene name; example CMT-SORD.
+
+Three genes make up more than 90% of patients with an autosomal-dominant diagnosis: PMP22 duplications (CMT type 1A), MPZ variations (CMT type 1B), and MFN2 variations (CMT type 2A).
+
+## Classic CMT Presentation
+
+In general, CMT is length-dependent, sensorimotor, and slowly progressive. Patients often have subtle onset during childhood/adolescence that can manifest as frequent tripping, falls, and difficulty with activities that require ankle stability such as skating and running.
+
+Most patients remain ambulatory, but it is common for patients to need foot orthoses due to foot drop in the second and third decades of life. As the disease progresses, upper limb involvement and impairments in fine motor skills, such as handwriting or buttoning, may emerge.
+
+More aggressive presentations are known, and patients will present with delayed motor milestones leading to wheelchair dependence in early adulthood. Dejerine-Sottas neuropathy is a broad term for this phenotype, but is not limited to a specific genotype; it can happen with PMP22 duplications, MPZ variations, or MFN2 missense variants.
+
+The absence of other identifiable causes of peripheral neuropathy, such as diabetes mellitus or alcohol use, further strengthens suspicion for an inherited cause. Foot deformities, such as pes cavus and hammer toes, lower limb weakness, distal muscle atrophy, and sensory loss are hallmark signs. Upper limb involvement often follows lower limb symptoms but can be prominent in some genetic forms.
+
+## Exam
+
+Another feature that might clue you in to a hereditary cause is finding objective sensory deficits on exam, but the patient has no positive sensory symptoms (no tingling, pins/needles, etc.).
+
+### Foot and limb deformities
+
+CMT is characteristic for foot deformities, with cavovarus feet and hammertoes being characteristic.
+
+![Cavovarus foot (arrow) and hammertoes (arrowhead)](/images/neurmuscular/hammer_toes.png)
+
+### Motor
+
+The ankle dorsiflexors more so than plantarflexors, and intrinsic hand muscles are frequently weak and all can appear atrophied; proximal weakness may develop in some of the more severely debilitating forms of CMT.
+
+### Sensory
+
+Both "large-fibre" sensation (vibration and proprioception) and "small-fibre" sensation (pain and temperature) are reduced in a stocking--glove distribution.
+
+### Reflexes, coordination, and other findings
+
+Deep tendon reflexes are diminished or absent. A fine postural tremor or sensory ataxia may be present.
+
+# Other phenotypes of CMT and hereditary neuropathies
+
+-   **CMT-1X (CMT-GJB1)**: Can present as an asymmetric neuropathy, both clinically and electrophysiologically. It can also have acute central nervous system dysfunction in the form of transient stroke-like episodes with MRI changes. X-linked CMT represents an important and often underrecognized category of inherited neuropathies, accounting for approximately 10% to 20% of genetically diagnosed CMT cases. Patients with intermediate conduction velocities or transient central nervous system involvement (such as stroke-like episodes triggered by infection or high altitude) should be considered here.
+
+- **CMT3 / Dejerine-Sottas syndrome**: Broad term for aggressive early-onset presentations with delayed motor milestones and wheelchair dependence in early adulthood. Not limited to a specific genotype; can occur with PMP22 duplications, MPZ variations, or MFN2 missense variants. Now often categorized as early-onset forms of CMT1, CMT2, or CMT4.
+
+-   Early-onset demyelinating neuropathy with foot deformities and vocal cord or diaphragmatic involvement suggests involvement of **GDAP1 (CMT type 4A)**, whereas childhood-onset axonal neuropathy with prominent weakness and possible central nervous system involvement may point toward **SH3TC2 (CMT type 4C)**.
+
+-   **Hereditary neuropathy with liability to pressure palsies (HNPP)**: Completely different phenotype associated with episodic and recurrent motor-sensory neuropathies at entrapment sites (carpal tunnel, ulnar groove, fibular head). Palsies can last from hours to weeks.
+
+-   **Cerebellar ataxia, neuropathy, and vestibular areflexia syndrome (CANVAS)**: Sensory neuronopathy is central to the clinical presentation, frequently preceding or paralleling cerebellar and vestibular symptoms.
+
+-   **Hereditary sensory and autonomic neuropathies (HSAN)** and **distal hereditary motor neuropathies (dHMN)**: Additional distinct categories, predominantly affecting sensory or motor fibers, respectively. Patients with small fiber neuropathies characterized predominantly by burning pain, temperature dysregulation, and autonomic symptoms should prompt consideration of mutations in serine palmitoyltransferase long chain base subunit 1 (SPTLC1) or serine palmitoyltransferase long chain base subunit 2 (SPTLC2), which underlie HSAN (Types I and II).
+
+## Electrophysiology
+
+-   **CMT1**: Demyelinating subtype; defined by uniformly slowed conduction velocities, typically less than 38 m/s. In general, but especially for CMT1A, NCS will show homogenously reduced conduction velocities (around 25 m/s) with reduced CMAP due to secondary axonal loss.
+
+-   **CMT2**: Axonal subtype; defined as low CMAP with conduction velocity \> 38 m/s.
+
+-   Intermediate conduction velocities, ranging from 25 m/s to 45 m/s, have been associated with a specific set of genes (GJB1, DNM2, YARS, MPZ, INF2, GNB4).
+
+-   Asymmetric slowing of nerve conduction velocities, temporal dispersion, and conduction blocks, which are characteristic of acquired inflammatory neuropathies, may be found in patients with missense variations in GJB1 (CMT type 1X) or biallelic variations in FIG4 (CMT4J).
+
+-   **HNPP**: Marked slowing of the ulnar and sural sensory nerve conduction velocities, with or without low amplitude sensory nerve action potentials, and relatively preserved motor nerve conduction velocities; prolonged distal motor latencies, particularly in the median and fibular nerves; and conduction block and focal slowing at entrapment sites, particularly during a palsy episode.
+
+![Suggested diagnostic workflow for CMT](/images/neurmuscular/diagnostic_workflow.png)
+
+## Genetic testing
+
+Genetic counseling is essential prior to genetic testing so the patient understands social, familial and possible monetary repercussions of genetic testing.
+
+Clinical phenotyping remains the cornerstone of evaluating patients with suspected inherited neuropathies. **Key point: Clinical phenotypes strongly correlate with specific genetic subtypes.**
+
+A positive family history strongly supports the diagnosis of an inherited neuropathy; however, its absence does not exclude a genetic etiology. Consider this specially in patients with small families where recessive forms might be obscured.
+
+The causative gene mutation can be readily identified in over 91% of people with demyelinating CMT using commercially available genetic panels; the rate increases to 96.8% in CMT1 when short-read WGS is incorporated. By contrast, the causative mutation for axonal CMT is unknown in about half of patients even with incorporation of short-read WGS.
+
+![Approach to genetic testing based on clinical context](/images/neurmuscular/genetic_workflow.png)
+
+Variants are categorized into five tiers: pathogenic, likely pathogenic, uncertain significance (VUS), likely benign, and benign. This classification is based on a combination of evidence types, including population frequency data, computational predictions, functional studies, segregation analysis, de novo status, and previously reported pathogenicity in affected individuals.
+
+Segregation analysis within families remains one of the most powerful methods for assessing variant pathogenicity. Demonstrating that a variant co-segregates with disease across multiple affected family members strengthens the argument for pathogenicity, thus always try to include family members in genetic testing if a variant of uncertain significance has been found. Conversely, the presence of the variant in unaffected relatives may suggest reduced penetrance, variable expressivity, or a benign classification.
+
+The classification of variants of uncertain significance presents special challenges. Patients must be counseled that VUS are inconclusive and should not guide major clinical decisions. Periodic reanalysis of VUS, typically every 1--2 years, is recommended as additional evidence accumulates through published studies, population databases, and collaborative consortia efforts.
+
+Gene-disease validity is another important consideration. Some genes originally reported as disease-associated have been subsequently downgraded following more rigorous analysis. Clinicians and laboratories must ensure that the genes in which variants are identified have well-established links to neuropathy phenotypes.
+
+# How to manage
+
+Individuals with hereditary neuropathies are especially susceptible to comorbid conditions that can aggravate peripheral nerve dysfunction. Routine screening and the timely treatment of diabetes mellitus, hypothyroidism, vitamin deficiencies, and monoclonal gammopathies are recommended. In particular, diabetes has been shown to worsen neuropathy severity in CMT type 1A, with prominent effects on motor function and axonal integrity.
+
+Rehabilitation is a cornerstone of management and should address distal and proximal weakness, gait, balance, endurance, and manual dexterity. Although high-quality trial data are limited, physical and occupational therapy, assistive devices, orthotics, and adaptive strategies for daily activities are widely used to improve function, reduce falls, and prevent secondary complications.
+

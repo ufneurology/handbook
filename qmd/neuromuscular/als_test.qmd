@@ -1,0 +1,140 @@
+---
+title: "Amyotrophic Lateral Sclerosis"
+category: "Neuromuscular"
+format:
+  html:
+    toc: true
+    toc-depth: 3
+---
+
+# What is ALS?
+
+ALS causes death of neurons in the motor cortex and of alpha motor neurons in the brainstem and spinal cord. This gives it the classic appearance of combined upper and lower motor neuron signs.
+
+Although it is known to affect patients of all ages, it is rare to happen in the second decade of life and more common in the seventh and eighth. Incidence is 2 per 100,000. Median survival from symptom onset is 2–3 years, but can range from less than a year to 20 years.
+
+Pathology is variable. Misfolded TDP-43 protein is found in patients with sporadic ALS and those with ALS associated with all other variations. Inclusions of misfolded SOD protein are found in patients with SOD1 variations; misfolded FUS protein is found in patients with FUS variations.
+
+It can take 6–18 months from symptom onset to reach a diagnosis, thus all neurologists should understand its presentation and diagnostic features as to minimally delay management for this incurable neurodegenerative condition.
+
+# How does it present?
+
+Classical presentation is of a patient with both UMN signs (hyperreflexia, spasticity), LMN signs (areflexia, muscle atrophy), and bulbar symptoms (spastic dysarthria, difficulty swallowing).
+
+In reality there is a lot of overlap between these, and at onset:
+
+- 1/3 of patients will have UMN signs
+- 1/3 of patients will have LMN signs
+- 1/3 of patients will have bulbar weakness
+
+It is important to note that on presentation there will be varying degrees of how much the UMN and LMN symptoms will be present, with some variants having damage to one type of neuron only post-mortem.
+
+Some more subtle UMN signs that might need to be specifically asked about include sialorrhea, dysphagia, and gait issues including “catching toes” leading to falls.
+
+For LMN, muscle atrophy can be reported by patient or family members. Cramping can be a sign of denervated muscles. Same for fasciculations; patients sometimes won’t catch them, but those close to them might.
+
+Onset is also usually focal, with an asymmetric appearance with initial progression. Deficits progress initially within one affected region, and then spread to other limbs and cortex/alpha motor neurons/bulbar muscles.
+
+- If only UMN, then it is called primary lateral sclerosis (<5% of patients; most will develop LMN within 5 years, thus also called UMN-predominant ALS).
+- If only LMN, then it is called progressive muscular atrophy (sometimes called LMN-predominant ALS, as post-mortem studies have consistently shown subclinical cortical involvement).
+- If only LMN at the limbs (arms or legs), then it is called flail arm/leg syndrome.
+
+Not only is it loss of motor nerves; about 40% of patients will lose frontal or temporal nerves leading to cognitive impairment and possibly frontotemporal dementia. 40% will have pseudobulbar affect (emotional lability out of proportion to the patient’s feelings).
+
+## Examination Findings
+
+Split hand pattern is common early in the disease course. This happens when the thenar muscles are weak to a greater degree than the hypothenar eminence.
+
+![Left hand is normal, right hand has split hand sign (notice atrophy near the thumb)](/images/neurmuscular/als_split_hand.png)
+
+Clinically, to better differentiate ALS from confounding diagnoses such as cervical myelopathy, we need to test for the palmomental reflex and the jaw jerk reflex, which indicate UMN signs above the cervical spine and are highly specific for ALS.
+
+![Abnormal Jaw Jerk reflex](/images/neurmuscular/jaw-jerk-abnormal.mp4)
+
+![Abnormal Palmo-Mental Reflex](/images/neurmuscular/abnormal_palmomental.mp4)
+
+Spastic speech is also something to be recognized, very characteristic of ALS.
+
+![](/images/neurmuscular/spastic_dysarthria_2.mp4)
+
+![](/images/neurmuscular/spastic_speech_1.mp4)
+
+Pseudobulbar affect can be mild, such as smiling when talking about the serious nature of ALS, or severe, such as laughing at inappropriate times (e.g., at a funeral).
+
+Frontotemporal dementia includes a spectrum of clinical variants: behavioral (which is associated with ALS), semantic, and progressive nonfluent aphasia. Features of the behavioral variant are apathy and social withdrawal, paucity of speech, impatience, and rigidity. When symptoms of frontotemporal syndrome are pointed out, the patient’s family may comment that they predated the onset of weakness. Approximately 50% of patients with an ALS diagnosis have features of frontotemporal syndrome.
+
+Bladder and anal sphincter muscles are usually spared. Extraocular eye movements are also usually spared; only when disease has progressed to the point of mechanical ventilator dependence do these start getting affected.
+
+# How to diagnose?
+
+## Diagnostic Criteria
+
+El Escorial criteria have fallen out of favor, mainly due to their complexity in staging without demonstration of prognostic value. We use now the Gold Coast criteria. The Gold Coast criteria simplifies the possibilities of diagnosis into “ALS” versus “not ALS,” showing sensitivity of 92% and specificity of 88%.
+
+The Gold Coast criteria, in a 10,000-foot view, is primarily clinical with the NCS/EMG being relevant to exclude other potential diagnoses. EMG remains valuable in providing evidence of clinically occult LMN involvement but is an adjunct to a history- and examination-led diagnostic process. The primary utility of EMG is to assess subclinical denervation, as EMG can detect denervation in affected muscles by evidence for collateral reinnervation before the muscle becomes weak. EMG also verifies denervation beyond the involvement of specific nerves and spinal roots. EMG features include active and chronic denervation.
+
+## The Gold Coast criteria for the diagnosis of amyotrophic lateral sclerosis
+
+1. **Progressive** motor impairment documented by history or repeated clinical assessment, preceded by normal motor function,
+
+**AND**
+
+2. The presence of **upper**\* and **lower**† motor neurone dysfunction in at least **ONE body region**‡, with:
+
+   - upper and lower motor neurone dysfunction noted in the same body region if only one region is involved,
+   - or lower motor neurone dysfunction in at least TWO body regions,
+
+**AND**
+
+3. Investigations§ excluding other disease processes.
+
+\*Upper motor neurone dysfunction implies **at least one** of the following:
+
+- Increased deep tendon reflexes, including the presence of a reflex in a clinically weak and wasted muscle, or spread to adjacent muscles.
+- Presence of pathological reflexes, including Hoffman sign, Babinski sign, crossed adductor reflex, or snout reflex.
+- Increase in velocity-dependent tone (spasticity).
+- Slowed, poorly coordinated voluntary movement, not attributable to weakness of lower motor neurone origin or Parkinsonian features.
+
+†Lower motor neurone dysfunction in a given muscle requires **either**:
+
+- Clinical examination evidence of muscle weakness and muscle wasting, or
+- EMG abnormalities that must include both:
+  - Evidence of chronic neurogenic change, defined by large motor unit potentials of increased duration and/or increased amplitude (with polyphasia), and motor unit instability regarded as supportive but not obligatory evidence, and
+  - Evidence of ongoing denervation, including fibrillation potentials or positive sharp waves, or fasciculation potentials.
+
+‡Body regions are defined as bulbar, cervical, thoracic and lumbosacral. To be classified as an involved region with respect to lower motor neurone involvement, there must be abnormalities in TWO limb muscles innervated by different roots and nerves, or ONE bulbar muscle, or ONE thoracic muscle, either by clinical examination or by electromyography (EMG).
+
+§The appropriate investigations depend on the clinical presentation, and may include nerve conduction studies and needle EMG, MR or other imaging, biofluid studies, or other modalities as clinically indicated.
+
+## Differential Diagnosis
+
+Multifocal motor neuropathy (MMN), inclusion body myositis (IBM), cervical myelopathy, spinal and bulbar muscular atrophy, hereditary spastic paraparesis.
+
+# Genetics
+
+Genetic and sporadic forms are indiscernible clinically and thus your suspicion for genetic forms must be high at diagnosis. As such, it is reasonable to offer testing to all patients with ALS, as approximately 10% of patients with sporadic ALS have variations in one of these genes, and individual gene-based treatments are being developed.
+
+Four autosomal dominant genes are most commonly linked to both familial and sporadic ALS:
+
+- **C9orf72** is susceptible to a pathogenic hexanucleotide repeat expansion. This expansion is the most common ALS-related gene variant, accounting for 40% and 5% to 7% of familial and sporadic ALS cases, respectively. It is associated with a risk of family members having ALS, frontotemporal dementia, and, less commonly, Parkinson disease and psychiatric disorders.
+- **TARDBP** encodes the protein TDP-43 and accounts for 4% and 2% of familial and sporadic ALS cases, respectively.
+- **FUS** accounts for 3% and 1% of familial and sporadic ALS cases, respectively.
+- **SOD1** accounts for 5% and 1% of familial and sporadic ALS cases, respectively.
+
+# How to manage ALS
+
+Three drugs are approved by the US Food and Drug Administration (FDA) for ALS as of 2026.
+
+Riluzole was approved in 1995. The pivotal trial used survival as the endpoint measure and was based on positive phase 2 and 3 trials, with a dose-response effect. Its action is believed to reduce possible excess glutamate.
+
+Tofersen was approved in 2023 for patients with SOD1 variations, as it uses an antisense oligonucleotide to reduce the SOD enzyme gene product. The phase 3 trial did not reach significance for the ALSFRS-R endpoint, but there were reduced SOD and neurofilament light chain levels, and extended posttrial data indicated significant slowing of progression.
+
+Edaravone is also FDA approved, although clinical trials show significant limitations in clinical significance and are less commonly used.
+
+Care in multidisciplinary clinics is the most effective way to optimally support patients and has clinical trial evidence that it increases survival. At UF we have it availible through the Fixel Institute, and at the VA Neurology clinic.
+
+Noninvasive ventilation is the most important intervention when the diaphragm weakens. The first symptoms are difficulties with sleep and signs of reduced forced vital capacity below 50% of predicted capacity. Bilevel ventilation is used initially at night, but some patients with progression of diaphragm weakness find benefit from daytime use. A few patients progress to the need for full-time respiratory support and can be managed with noninvasive ventilation. The alternative is tracheostomy for ventilation, but, except under emergency conditions, tracheal ventilation is generally not recommended over noninvasive ventilation. Patients should discuss their preferences for ventilation if an emergency should arise and have documentation of such.
+
+::: callout-tip
+The US Department of Veterans Affairs has given patients with ALS full disability status, and veterans with ALS should be encouraged to register, as the disability benefits are generous.
+:::

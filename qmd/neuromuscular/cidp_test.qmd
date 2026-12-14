@@ -1,0 +1,441 @@
+---
+title: "Chronic Inflammatory Demyelinating Polyneuropathy (CIDP)"
+category: "Neuromuscular"
+---
+
+# What is CIDP?
+
+CIDP has a puzzling paradox; patients experience both delay in diagnosis as well as a high rate of false positive diagnosis. It is estimated that about 50% CIDP cases are erroneous. This is largely due to the rarity of the condition, its clinical heterogeneity and lack of specific diagnostic biomarker.
+
+As such, understanding the presentation and diagnostic criteria is critical to establish the correct treatment to the correct patient.
+
+Chronic inflammatory sensory polyradiculoneuropathy is an acquired immune-mediated disorder characterized clinically by progressive or relapsing non–length-dependent sensory symptoms and signs, reduced reflexes, and gait ataxia. Anatomically, the disorder targets the dorsal nerve root, resulting in normal sensory and motor nerve conduction studies in its purest form. If pathology extends beyond the dorsal nerve root border, some degree of sensory conduction change may be observed.
+
+## Epidemiology
+
+CIDP is a rare disease; it affects between 1-9 people per 100,000. All cases of CIDP involve a recurrent inflammatory process leading to demyelination of the peripheral nerves and roots, but mechanisms vary due to a large array of antibodies implicated. About 60% of patients present with the typical form, while 40% have recognized variants.
+
+## Pathophysiology
+
+Although putative antibodies targeting nodal and paranodal proteins have been identified in a small subset of patients, in the majority of patients, no specific antibody or antigenic target is known. Nonetheless, evidence supporting an antibody-mediated disorder is strong. IgG and IgM deposits may be seen on the myelin sheath of sural nerve biopsies of patients with CIDP. The complement system is also believed to contribute to the pathogenesis of CIDP. Histopathologic analyses of nerve biopsies from patients with CIDP have revealed deposits of C3 and complement-fixing immunoglobulins, further implicating the complement cascade in the disease process.
+
+# How does it present?
+
+All CIDP forms must be relapsing-remitting or progressive sensorimotor deficits evolving over at least 8 weeks (two months).
+
+Although symptoms like pain and fatigue are important to recognize and manage, they should not define the clinical diagnosis of CIDP. Fatigue is common, affecting up to 75% of patients, and one third will report pain in the distal extremities. Mild autonomic dysfunction and cranial nerve dysfunction are possible but infrequent.
+
+## Typical presentation
+
+Typical CIDP presentation is as widespread as possible; it is a sensorimotor condition involving the proximal and distal segments of all four limbs. Large fibers are involved leading to absent muscle stretch reflexes and impairment in vibration/proprioception.
+
+## Atypical presentations
+
+About 10% of patients will present with acute-onset CIDP which can mimic GBS. Three or more relapses and deterioration beyond 8 weeks indicate a diagnosis of acute-onset CIDP rather than Guillain-Barré syndrome.
+
+Recognized CIDP variants include distal CIDP, multifocal CIDP, motor or motor-predominant CIDP, and sensory or sensory-predominant CIDP.
+
+Distal CIDP is characterized by slowly evolving distal sensory symptoms, sometimes with sensory ataxia. Weakness, if present, is mild and limited to the distal lower limbs.
+
+Multifocal CIDP is asymmetric, resulting in motor and sensory deficits that often follow named nerve or plexus distributions.
+
+Motor CIDP manifests as symmetric proximal and distal weakness, but, unlike typical CIDP, sensation is spared.
+
+Sensory CIDP experience proximal and distal sensation deficits in the upper and lower limbs, but strength remains intact.
+
+```{=html}
+<style>
+.cidp-wrap { overflow-x: auto; margin: 1rem 0 1.5rem; }
+.cidp-table {
+  width: 100%;
+  border-collapse: separate;
+  border-spacing: 0;
+  font-size: 0.92rem;
+  line-height: 1.35;
+}
+.cidp-table th {
+  background: #1f2937;
+  color: #f9fafb;
+  text-align: left;
+  font-weight: 600;
+  padding: 0.55rem 0.7rem;
+  position: sticky;
+  top: 0;
+}
+.cidp-table td {
+  padding: 0.5rem 0.7rem;
+  vertical-align: top;
+  border-bottom: 1px solid #e5e7eb;
+}
+.cidp-table tr:last-child td { border-bottom: none; }
+.cidp-table .type { font-weight: 650; }
+.badge {
+  display: inline-block;
+  font-size: 0.75rem;
+  font-weight: 650;
+  letter-spacing: 0.01em;
+  padding: 0.15rem 0.45rem;
+  border-radius: 999px;
+  white-space: nowrap;
+}
+.cat-typical td { background: #eff6ff; }
+.cat-typical .badge { background: #1d4ed8; color: #fff; }
+.cat-variant td { background: #f5f3ff; }
+.cat-variant .badge { background: #6d28d9; color: #fff; }
+</style>
+
+<div class="cidp-wrap">
+<table class="cidp-table">
+  <caption style="caption-side:top; text-align:left; font-weight:650; padding-bottom:0.4rem;">
+    CIDP types, clinical presentation, notes, and mimics to consider
+  </caption>
+  <thead>
+    <tr>
+      <th>CIDP type</th>
+      <th>Clinical presentation</th>
+      <th>Notes</th>
+      <th>Mimics to consider</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr class="cat-typical">
+      <td class="type"><span class="badge">Typical</span> Typical CIDP</td>
+      <td>Progressive or relapsing, symmetric proximal and distal weakness of arms and legs, sensory involvement in two limbs with reduced or absent reflexes</td>
+      <td>Relapsing or progressive, cranial nerves less affected, respiratory and autonomic involvement is rare</td>
+      <td>GBS (acute onset), nodopathies, POEMS</td>
+    </tr>
+    <tr class="cat-variant">
+      <td class="type"><span class="badge">Variant</span> Distal CIDP</td>
+      <td>Distal sensory loss, weakness in distal lower limbs</td>
+      <td>Two-thirds of patients with IgM paraproteinemia, often to myelin-associated glycoprotein</td>
+      <td>Anti-MAG neuropathy, CMT</td>
+    </tr>
+    <tr class="cat-variant">
+      <td class="type"><span class="badge">Variant</span> Multifocal CIDP</td>
+      <td>Sensory loss and motor weakness in multifocal pattern, asymmetric, upper limb predominant first, in >1 limb</td>
+      <td>Cranial nerves, including oculomotor, trigeminal, facial, vagal, and hypoglossal nerves, can be more frequently involved</td>
+      <td>Vasculitic neuropathy, MMN</td>
+    </tr>
+    <tr class="cat-variant">
+      <td class="type"><span class="badge">Variant</span> Focal CIDP</td>
+      <td>Sensory loss and muscle weakness in one limb</td>
+      <td>Usually affects the brachial or lumbosacral plexus</td>
+      <td>Plexopathy, radiculopathy</td>
+    </tr>
+    <tr class="cat-variant">
+      <td class="type"><span class="badge">Variant</span> Motor CIDP</td>
+      <td>Symmetric proximal and distal motor symptoms and signs without any sensory involvement</td>
+      <td>Normal sensory examination and sensory studies on electrodiagnostic testing; motor-predominant CIDP: no sensory symptoms or signs, but abnormal sensory nerve conduction studies</td>
+      <td>MMN, motor neuron disease</td>
+    </tr>
+    <tr class="cat-variant">
+      <td class="type"><span class="badge">Variant</span> Sensory CIDP</td>
+      <td>Sensory symptoms and signs without motor involvement</td>
+      <td>No weakness; usually transient clinical stage, evolves to involve motor strength in 70% of patients; sensory-predominant CIDP: no motor symptoms or signs, but abnormal motor nerve conduction studies</td>
+      <td>Sensory neuronopathy, paraneoplastic</td>
+    </tr>
+  </tbody>
+</table>
+</div>
+```
+
+# How to diagnose?
+
+For you to make a diagnosis of CIDP you need an electrophysiologic study that "strongly supports demyelination". As such, interpreting the results of NCS/EMG becomes a critical skill in the management of CIDP patients.
+
+The three key electrophysiological concepts to grasp are slowed conduction velocities, prolonged distal motor latencies and prolonged F-wave latencies. To establish minimal support for a demyelinating polyneuropathy, only one predefined abnormality needs to be present in one nerve. To establish strong support for a demyelinating polyneuropathy, two abnormalities are needed.
+
+## Caveats for a correct NCS/EMG interpretation
+
+To apply these criteria, skin temperature should be maintained at a minimum of 33°C (91.4°F) at the palm and 30°C (86.0°F) at the lateral malleolus. Motor conduction block or slowing in the median nerve across the wrist, the ulnar nerve across the elbow, or the peroneal nerve across the knee do not qualify. Common anatomic variants, in particular, Martin-Gruber anastomosis, should be excluded before determining that a conduction block is present.
+
+If distal motor amplitudes are severely reduced (less than 1 mV), interpretation of distal latency, conduction velocity and conduction block should be cautiously interpreted.
+
+```{=html}
+<div class="cidp-wrap">
+<table class="cidp-table">
+  <caption style="caption-side:top; text-align:left; font-weight:650; padding-bottom:0.4rem;">
+    Electrodiagnostic and Supportive Criteria for CIDP
+  </caption>
+  <thead>
+    <tr>
+      <th>Category</th>
+      <th>Criteria</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr class="cat-typical">
+      <td><strong>Motor nerve conduction criteria</strong></td>
+      <td></td>
+    </tr>
+    <tr>
+      <td>Strongly support demyelination (two nerves)</td>
+      <td>
+        • Motor distal latency prolonged ≥50% the upper limit of normal<br>
+        • Reduction in motor conduction velocity ≥30% below lower limit of normal<br>
+        • Prolongation of F-wave latency ≥20% above upper limit of normal where motor amplitudes are normal<br>
+        • Absence of F waves in two nerves + one other demyelinating parameter<br>
+        • Motor conduction block ≥30% reduction of proximal relative to distal motor amplitude, excluding tibial nerve<br>
+        • Abnormal temporal dispersion ≥30% duration increase between proximal and distal motor amplitudes
+      </td>
+    </tr>
+    <tr>
+      <td>Weakly support demyelination</td>
+      <td>Same as in “strongly supportive,” but in only one nerve</td>
+    </tr>
+    <tr class="cat-variant">
+      <td><strong>Sensory nerve conduction criteria</strong></td>
+      <td>Prolonged distal latency, reduced sensory nerve action potential amplitude, or slowed conduction velocities outside normal limits in two nerves (CIDP) or one nerve (possible CIDP)</td>
+    </tr>
+    <tr>
+      <td><strong>Additional requirements for CIDP variants</strong></td>
+      <td>
+        <strong>Distal CIDP:</strong> Motor criteria required in ≥2 upper limb nerves; Sensory conduction abnormalities in ≥2 nerves<br>
+        <strong>Multifocal CIDP:</strong> Motor and sensory criteria in ≥2 nerves in >1 limb; If ≥2 nerves in only one limb, then classified as focal CIDP<br>
+        <strong>Motor CIDP:</strong> Motor criteria in ≥2 nerves and sensory conduction normal in ≥4 nerves (if only 1 motor nerve, then possible motor CIDP)<br>
+        <strong>Sensory CIDP:</strong> Sensory nerve conduction velocity <80% of lower limit of normal in ≥2 nerves OR Sural sparing pattern
+      </td>
+    </tr>
+  </tbody>
+</table>
+</div>
+```
+
+## Diagnostic Guidelines
+
+Since CIDP was first described in the 1970s, more than 15 diagnostic criteria sets have been proposed. The current and most well established is the 2021 European Academy of Neurology/Peripheral Nerve Society (EAN/PNS) criteria.
+
+The EAN/PNS CIDP guidelines demonstrate a sensitivity of 77% to 93% and a specificity of 79% to 93%.
+
+```{=html}
+<div class="cidp-wrap">
+<table class="cidp-table">
+  <caption style="caption-side:top; text-align:left; font-weight:650; padding-bottom:0.4rem;">
+    Diagnostic Criteria for CIDP and Possible CIDP
+  </caption>
+  <thead>
+    <tr>
+      <th>Category</th>
+      <th>Criteria</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr class="cat-typical">
+      <td><strong>CIDP</strong></td>
+      <td>
+        • Clinical criteria for CIDP or variant<br>
+        • Electrophysiologic criteria “strongly supporting demyelination”<br>
+        • No alternative explanation
+      </td>
+    </tr>
+    <tr class="cat-variant">
+      <td><strong>Possible CIDP</strong></td>
+      <td>
+        • Clinical criteria for CIDP or variant<br>
+        • Electrophysiologic criteria “weakly supporting demyelination”<br>
+        • No alternative explanation
+      </td>
+    </tr>
+  </tbody>
+</table>
+</div>
+```
+
+## Supportive diagnostic features
+
+None are independently diagnostic of CIDP, and each carries the potential to mislead rather than clarify if interpreted in isolation, but in cases where the diagnosis is uncertain, supportive diagnostic tools, such as CSF analysis, imaging studies, nerve biopsy, and evaluation of treatment response, can help increase diagnostic confidence and accuracy.
+
+These can be used to elevate the diagnosis of possible CIDP to CIDP.
+
+```{=html}
+<div class="cidp-wrap">
+<table class="cidp-table">
+  <caption style="caption-side:top; text-align:left; font-weight:650; padding-bottom:0.4rem;">
+    Diagnostic Findings Considered Supportive of CIDP
+  </caption>
+  <thead>
+    <tr>
+      <th>Evaluation</th>
+      <th>CIDP</th>
+      <th>Caution</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>CSF</td>
+      <td>Cytoalbuminologic dissociation</td>
+      <td>CSF is never diagnostic in isolation. CSF protein may be elevated in diabetes, degenerative spinal stenosis, or patients older than 50 years. White blood cell count >50 per mm³ suggests infectious or infiltrative disorders rather than CIDP</td>
+    </tr>
+    <tr>
+      <td>Imaging</td>
+      <td>MRI or ultrasound with nerve enlargement or enhancement</td>
+      <td>Imaging is never diagnostic in isolation. Established normative data not well established, especially for MRI</td>
+    </tr>
+    <tr>
+      <td>Nerve biopsy</td>
+      <td>Thinly myelinated axons and onion bulbs, perivascular macrophage clusters, and demyelination on electron microscopy</td>
+      <td>Poor sensitivity and specificity</td>
+    </tr>
+    <tr>
+      <td>Response to treatment</td>
+      <td>Objective improvement following initiation of immunotherapy</td>
+      <td>Subjective changes alone are not adequate. Objective improvements in at least one impairment metric and one disability metric, together with subjective improvements, are encouraged for positive “tests of treatment”</td>
+    </tr>
+  </tbody>
+</table>
+</div>
+```
+
+Elevate to CIDP if:
+
+- Typical possible CIDP + two supportive criteria
+- Distal possible CIDP meeting upper limb nerve conduction study criteria + two supportive criteria
+- Multifocal possible CIDP + two supportive criteria
+- Motor possible CIDP + two supportive criteria
+
+May NOT be elevated to CIDP if:
+
+- Typical CIDP with nondiagnostic motor nerve conduction study + objective treatment response + one other supportive criteria
+- Distal possible CIDP with only lower limb motor nerve conduction abnormalities
+- Focal CIDP
+- Sensory CIDP
+
+## CIDP diagnostic mimics
+
+Mimics should be parsed based on which subtype of CIDP the patient might be presenting with; Mimics of distal CIDP, for example, are much different from the mimics of motor CIDP. Heightened diagnostic diligence is encouraged when a possible CIDP variant is encountered.
+
+All patients with CIDP, regardless of phenotype, should be evaluated for the presence of monoclonal proteins. Recommended testing includes serum protein electrophoresis with immunofixation to improve sensitivity for low-level paraproteins and determine the immunoglobulin class and light chain type. Spot urine immunofixation should also be performed to detect light chains (Bence Jones protein), and serum free light chain measurements may reveal abnormalities not otherwise identified. If a monoclonal gammopathy is detected, further diagnostic workup is warranted, and referral to hematology-oncology should be strongly considered.
+
+One additional red flag that requires special mention is the treatment response. Just as objective improvement following immunotherapy can be considered supportive of the CIDP diagnosis in the appropriate clinical setting, failure to respond to therapy should argue against that diagnosis.
+
+Several clinically based outcome measures may be used in daily clinical practice to assess response to therapy. Outcome measures proven helpful in the evaluation of patients with CIDP include strength impairment by grip strength testing or Medical Research Council scoring and the INCAT disability scores. For the MRC a minimally important difference is considered ≥2 to 4 points, while for the INCAT disability score a one-point change except 0 to 1 (or 1 to 0) in upper limb is considered meaningful.
+
+```{=html}
+<div class="cidp-wrap">
+<table class="cidp-table">
+  <caption style="caption-side:top; text-align:left; font-weight:650; padding-bottom:0.4rem;">
+    CIDP types, clinical presentation, treatment response, red flags, and mimics
+  </caption>
+  <thead>
+    <tr>
+      <th>CIDP type</th>
+      <th>Clinical presentation</th>
+      <th>Treatment response</th>
+      <th>Clinical red flags</th>
+      <th>Laboratory red flags</th>
+      <th>Mimics to consider</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr class="cat-typical">
+      <td class="type">Typical CIDP</td>
+      <td>Progressive or relapsing, symmetric proximal and distal weakness of arms and legs, sensory involvement in two limbs with reduced or absent reflexes</td>
+      <td>Response to IV immunoglobulin (IVIg), corticosteroids, efgartigimod alfa, plasma exchange</td>
+      <td>—</td>
+      <td>—</td>
+      <td>—</td>
+    </tr>
+    <tr class="cat-variant">
+      <td class="type">Distal CIDP</td>
+      <td>Distal sensory loss, weakness in distal lower limbs</td>
+      <td>May be less responsive than typical CIDP</td>
+      <td>Family history of neuropathy; dysautonomia; severe pain; tremor or ataxia; cardiomyopathy; weight loss</td>
+      <td>IgG, IgA, or IgM monoclonal protein; poorly controlled hemoglobin A1c; elevated vascular endothelial growth factor (VEGF)</td>
+      <td>Amyloid light chain or transthyretin amyloidosis; hereditary neuropathy (Charcot-Marie-Tooth disease); anti-myelin-associated glycoprotein neuropathy; autoimmune nodopathy; polyneuropathy, organomegaly, endocrinopathy, monoclonal plasma cell disorder, and skin changes (POEMS)</td>
+    </tr>
+    <tr class="cat-variant">
+      <td class="type">Multifocal CIDP</td>
+      <td>Sensory loss and motor weakness in multifocal pattern, asymmetric, upper limb predominant first, in >1 limb</td>
+      <td>Similar to typical CIDP</td>
+      <td>Severe pain; very acute onset; systemic inflammatory disorder; family history; spared sensation; upper motor neuron findings</td>
+      <td>Antinuclear antibody and antineutrophil cytoplasmic antibodies; GM1 antibody; widespread active or chronic changes on EMG; poorly controlled hemoglobin A1c</td>
+      <td>Vasculitis; hereditary neuropathy with liability to pressure palsies (HNPP); multifocal motor neuropathy; neurogenic amyotrophy; diabetic lumbosacral radiculoplexopathy; peripheral nerve tumor; motor neuron disease</td>
+    </tr>
+    <tr class="cat-variant">
+      <td class="type">Focal CIDP</td>
+      <td>Sensory loss and muscle weakness in one limb</td>
+      <td>Similar to typical CIDP</td>
+      <td>—</td>
+      <td>—</td>
+      <td>—</td>
+    </tr>
+    <tr class="cat-variant">
+      <td class="type">Motor CIDP</td>
+      <td>Symmetric proximal and distal motor symptoms and signs without any sensory involvement</td>
+      <td>Similar to typical CIDP, but may worsen with corticosteroids</td>
+      <td>Bulbar or ocular symptoms and signs; family history; upper motor neuron findings; proximal only; asymmetric; rash</td>
+      <td>Creatine kinase elevation; acetylcholine receptor or muscle-specific kinase (MuSK) antibody positive</td>
+      <td>Inflammatory myopathy; myasthenia gravis; Lambert-Eaton myasthenic syndrome; multifocal motor neuropathy; motor neuron disease</td>
+    </tr>
+    <tr class="cat-variant">
+      <td class="type">Sensory CIDP</td>
+      <td>Sensory symptoms and signs without motor involvement</td>
+      <td>Similar to typical CIDP</td>
+      <td>Family history of neuropathy; distal only; prominent pain or dysautonomia; malignancy; toxic exposures (eg, alcohol, chemotherapy)</td>
+      <td>Hemoglobin A1c; nutritional (vitamin B12, vitamin B6, and vitamin B1 [thiamine]); paraneoplastic antibodies; ganglioside antibodies; monoclonal protein; thyroid abnormality</td>
+      <td>Paraneoplastic; chronic inflammatory sensory polyneuropathy; cerebellar ataxia, neuropathy, and vestibular areflexia syndrome (CANVAS); chronic ataxic neuropathy, ophthalmoplegia, IgM paraprotein, cold agglutinins, and disialosyl antibodies (CANOMAD); anti-myelin-associated glycoprotein neuropathy; distal sensory axonal neuropathy due to endocrine, metabolic, toxic, or idiopathic causes</td>
+    </tr>
+  </tbody>
+</table>
+</div>
+```
+
+# How to manage CIDP
+
+Evidence-based effective therapies for the treatment of CIDP include corticosteroids, IVIg, subcutaneous immunoglobulin, efgartigimod alfa, and plasmapheresis. At least 80% to 90% of patients improve with one or more of these therapies. There is no definitive consensus regarding the optimal first-line intervention; initial therapy selection is typically guided by patient-specific factors such as comorbid conditions, prior treatment responses, individual preferences, medication accessibility, and cost considerations.
+
+## IVIG
+
+Evidence-based induction therapy typically consists of IVIg 2 g/kg, administered over 2 to 5 days, followed by a maintenance regimen of 1 g/kg every 3 weeks. An alternative strategy involves continuing with 2 g/kg every 3 to 4 weeks following the initial induction course.
+
+The best IVIg maintenance dose and schedule are not known, but in clinical practice, individually adapting the dose and frequency to the lowest effective dose that maximally sustains clinical improvement is encouraged. Typical optimized doses range from 0.4 g/kg to 1.0 g/kg administered every 2 to 6 weeks.
+
+## Subcutaneous IVIG
+
+Facilitated subcutaneous immunoglobulin combines hyaluronidase with immunoglobulin to transiently increase subcutaneous tissue permeability, enhancing IgG absorption, and enabling the administration of larger infusion volumes per session. Facilitated subcutaneous immunoglobulin is typically administered at doses of about 1 g/kg (range: 0.4 g/kg to 2.2 g/kg) every 4 weeks (range: 2 to 4 weeks).
+
+## Steroids
+
+A typical regimen begins with oral prednisone at 60 mg a day (or equivalent), followed by a gradual taper over 6 to 8 months. Pulsed corticosteroid therapy, administered either orally or intravenously, presents a potentially favorable alternative to daily dosing. Comparative studies suggest that, while pulsed and daily corticosteroids offer similar efficacy, but pulsed regimens may confer a more rapid clinical response and a reduced incidence of adverse effects.
+
+Pulsed steroids (as used in CIDP trials such as PREDICT): dexamethasone 40 mg PO daily for 4 consecutive days, repeated every 28 days (up to 6 cycles).
+
+## Fc receptor–targeting antibody
+
+Efgartigimod alfa (Vyvgart). Based on the ADHERE trial: subcutaneous efgartigimod PH20 1000 mg weekly.
+
+Most who respond to efgartigimod alfa do so within 12 weeks.
+
+## Plasmapheresis
+
+Patients start with five sessions of plasma exchange every other day, and can then continue on a maintenance regimen of once or twice weekly, followed by a slow wean in frequency based on clinical response. More than 90% of patients who respond to IVIg do so by the third maintenance infusion.
+
+Regardless of therapy, if a clear treatment response is not documented by 3 to 6 months, reconsidering the treatment drug, treatment dose, or diagnosis is advisable.
+
+To minimize the risk of overtreatment, structured and periodic trials of dose reduction or therapy optimization are recommended to determine the minimal effective dose and assess the continued need for ongoing treatment.
+
+# Dot phrase
+
+```
+# Chronic Inflammatory Demyelinating Polyneuropathy (CIDP)
+## Assessment
+Onset / course (relapsing-remitting or progressive ≥8 weeks):
+Typical vs variant (distal / multifocal / motor / sensory):
+NCS/EMG: strongly / weakly supports demyelination
+Supportive features (CSF, imaging, treatment response):
+Monoclonal protein evaluation:
+
+## Plan
+Rule out mimics (paraprotein, POEMS, MMN, nodopathy, genetic)
+Outcome measures: MRC sum, INCAT, grip strength
+
+# Treatment
+IVIg: induction 2 g/kg over 2–5 days → maintenance 1 g/kg q3 weeks (optimize to lowest effective dose 0.4–1 g/kg q2–6 weeks)
+SCIg (facilitated): ~1 g/kg q4 weeks (range 0.4–2.2 g/kg q2–4 weeks)
+Steroids: prednisone 60 mg daily with taper over 6–8 months; or pulsed dexamethasone 40 mg PO × 4 days q28 days
+Efgartigimod (Vyvgart Hytrulo): 1000 mg SC weekly
+Plasmapheresis: 5 exchanges qod → maintenance 1–2×/week with slow wean
+
+Reassess response at 3–6 months; if none, reconsider diagnosis or regimen
+Periodic dose reduction trials to confirm ongoing need
+```
